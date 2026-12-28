@@ -1,0 +1,23 @@
+name: Problem
+description: Something failed or came out wrong
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      description: Include the command you ran. If the picture is wrong, drag an image here.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Paste all of it. Remove keys and passwords.
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, Python 3.12
+    validations:
+      required: true
